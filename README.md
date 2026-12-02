@@ -32,7 +32,7 @@ output.
 
 On the kit's practice set (10 cubes, scrambles of 16-18 moves, par =
 scramble length - 2) this entry solves all 10 cubes and scores an
-estimated **727,045 / 1,000,000**, verified locally with the kit's own
+estimated **787,009 / 1,000,000**, verified locally with the kit's own
 checker.
 
 ## Run it
